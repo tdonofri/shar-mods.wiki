@@ -5,8 +5,8 @@ In this tutorial, I will show you how to get the hex value of custom rsd files a
 Firstly, you must have a 24000 hz stereo wav file. This is tricky to get, and requires both putting it into audacity, changing the **Default Sample Rate** to 24000 hz., and **resampling** the track to 24000 hz.
 
 ![](http://manual.audacityteam.org/m/images/3/3e/reference_quality_basic7.png)
-Simply replace 41000 with 24000 
-YOU MUST DO THIS EVERY TIME, EVEN IF THE DEFAULT RATE IS ALREADY 24000 hz, YOU MUST RECONFIRM EVERY TIME 
+
+**Simply replace 41000 with 24000; YOU MUST DO THIS EVERY TIME, EVEN IF THE DEFAULT RATE IS ALREADY 24000 hz, YOU MUST RECONFIRM EVERY TIME **
 
 **Step Two **
 
