@@ -21,8 +21,10 @@ Now we will pad the hex value with zeros until it has Eight characters
 Then we will split the values into groups of Two and reverse the order of the entire set of numbers e.x. (3T 03 E4 00 turns into 00 4E 30 T3) 
 
 **Step Three **
-
-Now we are going to input the hex value we have calculated into the rms file for whatever level you want to replace. Extract the rms file by opening **music01.rcf** in the game's directory. Find **l1_music.rms** inside and extract it. Now use this list to find the hex value for a song you intend to replace. Now open this up in a hex editor such as HxD. Use the search function and select **Hex Values** before you search. Also, be sure to select **All Directions** before you search. Now replace the value you searched with the value we found earlier for your rsd file. 
+![](https://lh3.googleusercontent.com/-_h5AvrVa7Vc/WBN9PZXAAWI/AAAAAAAAAmo/-g2MBWHhrns/s0/HxD_2016-10-28_12-30-52.png)
+Now we are going to input the hex value we have calculated into the rms file for whatever level you want to replace. Extract the rms file by opening **music01.rcf** in the game's directory. Find **l1_music.rms** inside and extract it. Now use this list to find the hex value for a song you intend to replace. Now open this up in a hex editor such as HxD. Use the search function and select **Hex Values** before you search. Also, be sure to select **All Directions** before you search.
+![](https://lh3.googleusercontent.com/-51ZIjpREqDM/WBN9Q_wyDZI/AAAAAAAAAms/MTpBVzuT3BE/s0/HxD_2016-10-28_12-30-59.png)
+ Now replace the value you searched with the value we found earlier for your rsd file. 
 
 **Final Notes** 
 
