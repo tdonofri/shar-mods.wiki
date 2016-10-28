@@ -25,7 +25,7 @@ Now we are going to input the hex value we have calculated into the rms file for
 
 **Final Notes** 
 
-Usually when people use an incorrect hex value, you will get this error: Please Insert The Simpsons Hit & Run Disk 1 This can be fixed by undoing your change. Note, this error is not immediate, it happens after the length of the song's hex value is cycled once. Having a revisions .txt file is recommended. 
+Usually when people use an incorrect hex value, you will get this error: **Please Insert The Simpsons Hit & Run Disk 1** This can be fixed by undoing your change. Note, this error is not immediate, it happens after the length of the song's hex value is cycled once. Having a revisions .txt file is recommended. 
 
 Credit for original tutorial: [Loren Goodwin](https://donutteam.com/forum/profile/duckdotexe/) 
 [http://manual.audacityteam.org/man/quality_preferences.html](Audacity image taken from)
