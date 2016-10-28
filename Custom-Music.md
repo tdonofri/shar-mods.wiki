@@ -6,6 +6,8 @@ Firstly, you must have a 24000 hz stereo wav file. This is tricky to get, and re
 
 ![](http://manual.audacityteam.org/m/images/3/3e/reference_quality_basic7.png)
 
+![](https://lh3.googleusercontent.com/-xz-5x6w26_k/WBN-AwtzV1I/AAAAAAAAAm0/RH6MoGcjjXg/s0/audacity_2016-10-28_12-34-11.png)
+
 **Simply replace 41000 with 24000; YOU MUST DO THIS EVERY TIME, EVEN IF THE DEFAULT RATE IS ALREADY 24000 hz, YOU MUST RECONFIRM EVERY TIME **
 
 **Step Two **
