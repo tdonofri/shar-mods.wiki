@@ -15,6 +15,7 @@ Also put the file in **YourMod/CustomFiles/sound/music/example.rsd **
 Now you have to find the hex value of the file. Note: The Windows 10 Calculator seems to give me incorrect results, use an alternative if you can 
 
 This is done by changing the calculator mode to Programmer
+![](https://drive.google.com/a/cthss.org/file/d/0Bwkd3J4dLg3-MVF6TXpYOTV1U1U/view?usp=drivesdk)
 
 Now we will pad the hex value with zeros until it has Eight characters 
 Then we will split the values into groups of Two and reverse the order of the entire set of numbers e.x. (3T 03 E4 00 turns into 00 4E 30 T3) 
