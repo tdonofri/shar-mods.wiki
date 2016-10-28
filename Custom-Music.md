@@ -29,4 +29,4 @@ Usually when people use an incorrect hex value, you will get this error: **Pleas
 
 Credit for original tutorial: [Loren Goodwin](https://donutteam.com/forum/profile/duckdotexe/) 
 
-[http://manual.audacityteam.org/man/quality_preferences.html](Audacity image taken from)
+Audacity image taken from: http://manual.audacityteam.org/man/quality_preferences.html
